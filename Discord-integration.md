@@ -6,3 +6,5 @@ https://discordapp.com/developers/applications/
 
 Copy the Client ID and Client Secret into
 ..... TODO: where do these go in a localdev setup??
+
+Probably also need to setup the Oauth2 redirect...
