@@ -18,3 +18,6 @@ Which actually calls:
 `plugins\rikki\heroeslounge\classes\matchmaking\Swiss.php`
 
 Which in turn actually calls a python script in the same dir, which itself calls a second python script to do the actual matchmaking.
+
+You might also be interested in replay parsing:
+`plugins\rikki\heroeslounge\classes\replayparsing\ReplayParsing.php`
